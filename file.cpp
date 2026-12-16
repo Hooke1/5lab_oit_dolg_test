@@ -8,7 +8,7 @@ void main()
     SetConsoleOutputCP(1251);
 
     float h;
-    printf("Введите высоту в метрах1=");
+    printf("Введите высоту в метр1ах1=");
     scanf_s("%f", &h);
 
     float g = 9.8;
